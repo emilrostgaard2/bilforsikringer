@@ -53,6 +53,7 @@ jobs:
           lftp -c "
             set ftp:ssl-allow true;
             set ftp:list-options -a;
+            set xfer:clobber on;
             set ssl:verify-certificate no;
             set ftp:passive-mode true;
             set net:max-retries 6;
@@ -63,7 +64,9 @@ jobs:
             set mirror:parallel-transfer-count 1;
             set cmd:fail-exit no;
             open -u '$BRUGER','$KODE' '$SERVER';
-            mirror --reverse --continue --verbose=1 \
+            rm -f public_html/.htaccess;
+            put -O public_html .htaccess;
+            mirror --reverse --transfer-all --verbose=1 \
               --exclude-glob .git/ \
               --exclude-glob .github/ \
               --exclude-glob '*.md' \

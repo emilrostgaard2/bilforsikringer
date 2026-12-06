@@ -217,3 +217,10 @@ Bygget oven på v36. Estimatmetoden, omdirigeringerne og de omskrevne modelsider
 - Nye titler/beskrivelser på 45 sider ud fra Search Console (sep.–dec.): søgeord først, 2026, målte priser i titlen på modelsider. /erhverv/ havde en forkert beskrivelse ("Vi tilbyder fleksible forsikringsløsninger").
 - Nye korte svar på /ordbog/firmabil/, /erhverv/, /veteranbil/, /motorcykelforsikring/, /18-aarige/, /zeekr/.
 - article:modified_time synkroniseret med dateModified på alle sider.
+
+## Opdatering (47) – 6. december 2026
+- Faktatjek af alle 262 indholdssider (ca. 280 rettelser med kilde): Topdanmark → If (24.11.2026), VW-garanti, vildtpåkørsel 1812, veteranbil 30 år, fri bil 22,5 %, 17-årige alene-kørsel, Forsia, Coop/Købstædernes m.fl.
+- Kilder tilføjet på ca. 80 sider, der manglede eksterne kilder.
+- Nye sider: /kia/ev6/ (målt pris), /xpeng/l03/, /zeekr/7x/, /zeekr/7gt/. /ordbog/firmabil/ skrevet om.
+- Konstruerede eksempler mærket som eksempler. FAQ-schema synkroniseret med synlig FAQ.
+- .htaccess: kia/ev6 ikke længere omdirigeret; gammel CSS-omdirigering peger på eksisterende fil. Regel om dobbelte skråstreger må ALDRIG tilføjes (giver fejl 500 hos Simply).

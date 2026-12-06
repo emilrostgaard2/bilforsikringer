@@ -10,7 +10,7 @@ Disallow: /*?s=
 # Eksplicit adgang, så indholdet kan hentes og citeres i AI-svar.
 # Bemærk: search-crawlerne (OAI-SearchBot, PerplexityBot, Claude-SearchBot)
 # er dem der giver citation. Trænings-crawlerne (GPTBot, ClaudeBot, CCBot)
-# giver ikke citation — slet deres linjer hvis du ikke vil trænes på.
+# giver ikke citation: slet deres linjer hvis du ikke vil trænes på.
 
 User-agent: OAI-SearchBot
 Allow: /

@@ -209,3 +209,11 @@ Bygget oven på v36. Estimatmetoden, omdirigeringerne og de omskrevne modelsider
 
 ## Opdatering (45) – 24. nov. 2026
 - /om-os/: link til søstersiden billigste-bilforsikring.dk (domænenavn som linktekst) ved siden af bilforsakringspriser.se. Kun dette ene sted.
+
+## Opdatering (46) – 6. dec. 2026
+- DEPLOY: .github/workflows/deploy.yml understøtter nu update.zip. Læg en zip ved navn update.zip i roden af repoet (via GitHub -> Add file -> Upload files). Workflowet pakker den ud oven i sitet (også .htaccess), sletter mapperne i .github/slet.txt lokalt og på serveren, committer og uploader. Så bliver skjulte filer aldrig glemt igen.
+- FEJL RETTET: repoet havde den gamle .htaccess fra 8. okt., så de 69 omdirigerede sider var live igen, og /mg/ blev omdirigeret forkert. Rettet + 70 gamle mapper slettet på serveren.
+- 114 afbrudte tekststumper fjernet på ca. 70 sider (afsnit der sluttede med ":" eller "fra ca." efter tidligere prisoprydning).
+- Nye titler/beskrivelser på 45 sider ud fra Search Console (sep.–dec.): søgeord først, 2026, målte priser i titlen på modelsider. /erhverv/ havde en forkert beskrivelse ("Vi tilbyder fleksible forsikringsløsninger").
+- Nye korte svar på /ordbog/firmabil/, /erhverv/, /veteranbil/, /motorcykelforsikring/, /18-aarige/, /zeekr/.
+- article:modified_time synkroniseret med dateModified på alle sider.

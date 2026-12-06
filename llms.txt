@@ -15,6 +15,7 @@
 - [Ordbog](https://bilforsikringer.nu/ordbog/): forsikringsbegreber forklaret
 
 ## Målte priser
+- [Bilforsikring priser 2026 – alle målinger samlet](https://bilforsikringer.nu/maalte-priser/): 37 bilmodeller og 13 selskaber for 19, 35 og 65 år
 - Model-, mærke- og selskabssider viser målte priser fra Sammenligner.dk (september 2026, fast profil: 35 år, København Ø, 17 skadefri år, 15.000 km, selvrisiko 5.000 kr.) med kilde. Selskabsmedianer: https://bilforsikringer.nu/billigste/#maalte-priser
 
 ## Metode og kilder

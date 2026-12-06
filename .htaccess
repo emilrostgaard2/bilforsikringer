@@ -1,5 +1,98 @@
 RewriteEngine On
 
+# https, uden www og uden index.html – først, så omdirigeringer nedenfor ikke kæder
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^(.*)$ https://bilforsikringer.nu/$1 [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^www\.bilforsikringer\.nu$ [NC]
+RewriteRule ^(.*)$ https://bilforsikringer.nu/$1 [R=301,L]
+
+# dobbelte skråstreger i stien → én (fx /side// → /side/)
+RewriteCond %{THE_REQUEST} ^[A-Z]+\s[^?\s]*//
+RewriteRule ^(.*)$ /$1 [R=301,L]
+
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^(.+)/index\.html$ /$1/ [R=301,L]
+
+# 301: modelsider uden efterspørgsel samlet på mærkesiden (30.09.2026)
+RewriteRule ^citroen/e-c4/?$ /citroen/ [R=301,L]
+RewriteRule ^citroen/e-c5-aircross/?$ /citroen/ [R=301,L]
+RewriteRule ^dacia/sandero/?$ /dacia/ [R=301,L]
+RewriteRule ^kia/niro/?$ /kia/ [R=301,L]
+RewriteRule ^kia/sportage/?$ /kia/ [R=301,L]
+RewriteRule ^mazda/cx-30/?$ /mazda/ [R=301,L]
+RewriteRule ^mazda/cx-80/?$ /mazda/ [R=301,L]
+RewriteRule ^mazda/mazda2/?$ /mazda/ [R=301,L]
+RewriteRule ^mazda/mx-5/?$ /mazda/ [R=301,L]
+RewriteRule ^polestar/3/?$ /polestar/ [R=301,L]
+RewriteRule ^seat/ateca/?$ /seat/ [R=301,L]
+RewriteRule ^seat/ibiza/?$ /seat/ [R=301,L]
+RewriteRule ^suzuki/across/?$ /suzuki/ [R=301,L]
+RewriteRule ^suzuki/grand-vitara/?$ /suzuki/ [R=301,L]
+RewriteRule ^toyota/corolla-cross/?$ /toyota/ [R=301,L]
+RewriteRule ^volkswagen/id6/?$ /volkswagen/ [R=301,L]
+RewriteRule ^volkswagen/tiguan/?$ /volkswagen/ [R=301,L]
+RewriteRule ^volvo/v60-cross-country/?$ /volvo/ [R=301,L]
+RewriteRule ^volvo/xc90/?$ /volvo/ [R=301,L]
+
+# 301: skabelonmodelsider uden efterspørgsel samlet på mærkesiden (v16, 30.09.2026)
+RewriteRule ^audi/a1/?$ /audi/ [R=301,L]
+RewriteRule ^audi/q2/?$ /audi/ [R=301,L]
+RewriteRule ^bmw/i5/?$ /bmw/ [R=301,L]
+RewriteRule ^fiat/ducato/?$ /fiat/ [R=301,L]
+RewriteRule ^fiat/panda/?$ /fiat/ [R=301,L]
+RewriteRule ^fiat/punto/?$ /fiat/ [R=301,L]
+RewriteRule ^fiat/tipo/?$ /fiat/ [R=301,L]
+RewriteRule ^ford/fiesta/?$ /ford/ [R=301,L]
+RewriteRule ^hyundai/bayon/?$ /hyundai/ [R=301,L]
+RewriteRule ^hyundai/i30/?$ /hyundai/ [R=301,L]
+RewriteRule ^hyundai/ix35/?$ /hyundai/ [R=301,L]
+RewriteRule ^kia/ev6/?$ /kia/ [R=301,L]
+RewriteRule ^kia/ev9/?$ /kia/ [R=301,L]
+RewriteRule ^mercedes/amg/?$ /mercedes/ [R=301,L]
+RewriteRule ^mercedes/b-klasse/?$ /mercedes/ [R=301,L]
+RewriteRule ^mercedes/cla-shooting-brake/?$ /mercedes/ [R=301,L]
+RewriteRule ^mercedes/e-klasse/?$ /mercedes/ [R=301,L]
+RewriteRule ^nissan/qashqai/?$ /nissan/ [R=301,L]
+RewriteRule ^peugeot/106-pris/?$ /peugeot/ [R=301,L]
+RewriteRule ^peugeot/207-pris/?$ /peugeot/ [R=301,L]
+RewriteRule ^peugeot/308-pris/?$ /peugeot/ [R=301,L]
+RewriteRule ^peugeot/407-pris/?$ /peugeot/ [R=301,L]
+RewriteRule ^peugeot/408-pris/?$ /peugeot/ [R=301,L]
+RewriteRule ^peugeot/508-pris/?$ /peugeot/ [R=301,L]
+RewriteRule ^skoda/fabia/?$ /skoda/ [R=301,L]
+RewriteRule ^skoda/kamiq/?$ /skoda/ [R=301,L]
+RewriteRule ^skoda/karoq/?$ /skoda/ [R=301,L]
+RewriteRule ^skoda/kodiaq/?$ /skoda/ [R=301,L]
+RewriteRule ^skoda/scala/?$ /skoda/ [R=301,L]
+RewriteRule ^skoda/superb/?$ /skoda/ [R=301,L]
+RewriteRule ^suzuki/baleno/?$ /suzuki/ [R=301,L]
+RewriteRule ^suzuki/celerio/?$ /suzuki/ [R=301,L]
+RewriteRule ^suzuki/jimny/?$ /suzuki/ [R=301,L]
+RewriteRule ^toyota/auris/?$ /toyota/ [R=301,L]
+RewriteRule ^toyota/corolla/?$ /toyota/ [R=301,L]
+RewriteRule ^toyota/land-cruiser/?$ /toyota/ [R=301,L]
+RewriteRule ^toyota/prius/?$ /toyota/ [R=301,L]
+RewriteRule ^toyota/proace/?$ /toyota/ [R=301,L]
+RewriteRule ^volkswagen/arteon/?$ /volkswagen/ [R=301,L]
+RewriteRule ^volkswagen/sharan/?$ /volkswagen/ [R=301,L]
+RewriteRule ^volkswagen/t-cross/?$ /volkswagen/ [R=301,L]
+RewriteRule ^volkswagen/touran/?$ /volkswagen/ [R=301,L]
+RewriteRule ^volkswagen/transporter/?$ /volkswagen/ [R=301,L]
+RewriteRule ^volvo/ec40/?$ /volvo/ [R=301,L]
+RewriteRule ^volvo/s60/?$ /volvo/ [R=301,L]
+RewriteRule ^volvo/v60/?$ /volvo/ [R=301,L]
+RewriteRule ^volvo/v90/?$ /volvo/ [R=301,L]
+
+# 301: rangeringssider uden datagrundlag samlet (v22, 30.09.2026)
+RewriteRule ^billigste-biler-unge-under-25/?$ /unge/ [R=301,L]
+RewriteRule ^billigste-peugeot-forsikring/?$ /peugeot/ [R=301,L]
+
+# 301: elversioner samlet på modelsiden (v14, 30.09.2026)
+RewriteRule ^peugeot/e-208-pris/?$ /peugeot/208-pris/ [R=301,L]
+RewriteRule ^peugeot/e-2008-pris/?$ /peugeot/2008-pris/ [R=301,L]
+
 # ── Tegnsæt: Simply sender text/html UDEN charset (WordPress sendte "text/html; charset=UTF-8") ──
 AddDefaultCharset UTF-8
 AddCharset UTF-8 .html .htm .txt .xml .css .js .svg .webmanifest .json
@@ -15,15 +108,6 @@ AddCharset UTF-8 .html .htm .txt .xml .css .js .svg .webmanifest .json
   </FilesMatch>
 </IfModule>
 
-RewriteCond %{HTTPS} !=on
-RewriteCond %{HTTP:X-Forwarded-Proto} !=https
-RewriteRule ^(.*)$ https://bilforsikringer.nu/$1 [R=301,L]
-
-RewriteCond %{HTTP_HOST} ^www\.bilforsikringer\.nu$ [NC]
-RewriteRule ^(.*)$ https://bilforsikringer.nu/$1 [R=301,L]
-
-RewriteRule ^index\.html$ / [R=301,L]
-RewriteRule ^(.+)/index\.html$ /$1/ [R=301,L]
 
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{2,5}$
@@ -98,7 +182,6 @@ RedirectMatch 301 "^/firmabil/?$" "/ordbog/firmabil/"
 RedirectMatch 301 "^/foererdaekning/?$" "/ordbog/foererulykke/"
 RedirectMatch 301 "^/groent\-kort/?$" "/ordbog/groent-kort/"
 RedirectMatch 301 "^/metode/?$" "/redaktionel-metode/"
-RedirectMatch 301 "^/mg/?$" "/bilmaerker/"
 RedirectMatch 301 "^/ordbog/anciennitet/?$" "/bonusklasse/"
 RedirectMatch 301 "^/ordbog/friskadedaekning/?$" "/kaskoforsikring/"
 RedirectMatch 301 "^/ordbog/kilometerbegraensning/?$" "/ordbog/kilometerbegransning/"
@@ -114,7 +197,7 @@ RedirectMatch 301 "^/ordbog/vaerkstedsvalg/?$" "/ordbog/skadesanmeldelse/"
 RedirectMatch 301 "^/peugeot/2008/?$" "/peugeot/2008-pris/"
 RedirectMatch 301 "^/peugeot/208/?$" "/peugeot/208-pris/"
 RedirectMatch 301 "^/peugeot/3008/?$" "/peugeot/3008-pris/"
-RedirectMatch 301 "^/peugeot/307\-pris/?$" "/peugeot/308-pris/"
+RedirectMatch 301 "^/peugeot/307\-pris/?$" "/peugeot/"
 RedirectMatch 301 "^/phev/?$" "/hybridbil/"
 RedirectMatch 301 "^/redaktion/emil\-rostgaard\-clausen/?$" "/emil-clausen/"
 RedirectMatch 301 "^/selvrisiko\-bilforsikring/?$" "/selvrisiko-paa-bilforsikring/"
@@ -122,7 +205,7 @@ RedirectMatch 301 "^/tesla/model\-3/?$" "/tesla/model3/"
 RedirectMatch 301 "^/tesla/model3\-long\-range/?$" "/tesla/model3/"
 RedirectMatch 301 "^/toyota/aygo\-x/?$" "/toyota/aygo/"
 RedirectMatch 301 "^/ung\-bilist/?$" "/unge/"
-RedirectMatch 301 "^/volvo/v90\-cross\-country/?$" "/volvo/v60-cross-country/"
+RedirectMatch 301 "^/volvo/v90\-cross\-country/?$" "/volvo/"
 
 RedirectMatch 301 "^/author/admin/page/[0-9]+/?$" "/emil-clausen/"
 RedirectMatch 301 "^/author/.*$" "/emil-clausen/"
@@ -133,8 +216,9 @@ RedirectMatch 301 "^/skifte-bilforsikring/?$" "/skift/"
 RedirectMatch 301 "^/cookiepolitik/?$" "/cookiepolitik-eu/"
 RedirectMatch 301 "^/tesla/models/?$" "/tesla/"
 RedirectMatch 301 "^/volkswagen/ex40/?$" "/volvo/ex40/"
+RedirectMatch 301 "^/artikler/page/[0-9]+/?$" "/artikler/"
 RedirectMatch 301 "^/category/bilforsikring/?$" "/artikler/"
-RedirectMatch 301 "^/category/artikel/page/([0-9]+)/?$" "/artikler/page/$1/"
+RedirectMatch 301 "^/category/artikel/page/([0-9]+)/?$" "/artikler/"
 RedirectMatch 301 "^/category/.*$" "/artikler/"
 RedirectMatch 301 "^/citroen/e-c3-aircross/?$" "/citroen/e-c3/"
 RewriteRule "^grønt-kort/?$" "/ordbog/groent-kort/" [R=301,L]

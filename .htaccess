@@ -8,10 +8,6 @@ RewriteRule ^(.*)$ https://bilforsikringer.nu/$1 [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\.bilforsikringer\.nu$ [NC]
 RewriteRule ^(.*)$ https://bilforsikringer.nu/$1 [R=301,L]
 
-# dobbelte skråstreger i stien → én (fx /side// → /side/)
-RewriteCond %{THE_REQUEST} ^[A-Z]+\s[^?\s]*//
-RewriteRule ^(.*)$ /$1 [R=301,L]
-
 RewriteRule ^index\.html$ / [R=301,L]
 RewriteRule ^(.+)/index\.html$ /$1/ [R=301,L]
 

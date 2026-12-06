@@ -14,7 +14,6 @@ ford/fiesta
 hyundai/bayon
 hyundai/i30
 hyundai/ix35
-kia/ev6
 kia/ev9
 kia/niro
 kia/sportage

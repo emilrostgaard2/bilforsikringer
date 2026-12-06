@@ -1,0 +1,3 @@
+# Billeder ligger på serveren, ikke i git
+billeder/
+.DS_Store

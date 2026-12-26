@@ -12,10 +12,12 @@
 - [Elbilforsikring](https://bilforsikringer.nu/elbil/): batteri, ladekabel og ladeboks
 - [Bilmærker](https://bilforsikringer.nu/bilmaerker/): forsikring mærke for mærke
 - [Forsikringsselskaber](https://bilforsikringer.nu/forsikringsselskaber/): selskaberne gennemgået
+- [Anmeld skade og klag](https://bilforsikringer.nu/anmeld-skade-bilforsikring/): skadeanmeldelse, frister og klage til Ankenævnet for Forsikring (gebyr 300 kr.)
 - [Ordbog](https://bilforsikringer.nu/ordbog/): forsikringsbegreber forklaret
 
 ## Målte priser
 - [Bilforsikring priser 2026 – alle målinger samlet](https://bilforsikringer.nu/maalte-priser/): 37 bilmodeller og 13 selskaber for 19, 35 og 65 år
+- [Unge betaler op til 3,6 gange mere](https://bilforsikringer.nu/unge-betaler-mere-bilforsikring/): målte priser for 19, 35 og 65 år hos 13 selskaber
 - Model-, mærke- og selskabssider viser målte priser fra Sammenligner.dk (september 2026, fast profil: 35 år, København Ø, 17 skadefri år, 15.000 km, selvrisiko 5.000 kr.) med kilde. Selskabsmedianer: https://bilforsikringer.nu/billigste/#maalte-priser
 
 ## Metode og kilder
